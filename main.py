@@ -4,10 +4,7 @@ import pathlib
 # Dying-laptop last words, revised: the good-news/bad-news frame lands the
 # joke immediately, "3 a.m." keeps the history specific, and "just synced"
 # is the laptop's own verb turning its death into the owner's problem.
-LINE = (
-    "Good news: I'm dying. Bad news: "
-    "your 3 a.m. history just synced."
-)
+LINE = "Good news: I'm dying. Bad news: your 3 a.m. history just synced."
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 
 
